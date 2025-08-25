@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="edu.carroll.cs341.Cs341ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-08-25T17:48:20.226Z" hostname="ZACK-GACNIK-PC" time="0.468">
+  <properties/>
+  <testcase name="contextLoads()" classname="edu.carroll.cs341.Cs341ApplicationTests" time="0.468"/>
+  <system-out><![CDATA[11:48:13.929 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [edu.carroll.cs341.Cs341ApplicationTests]: Cs341ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:48:14.106 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration edu.carroll.cs341.Cs341Application for test class edu.carroll.cs341.Cs341ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-25 11:48:14,866 - [INFO] - from edu.carroll.cs341.Cs341ApplicationTests in Test worker 
+Starting Cs341ApplicationTests using Java 21.0.7 with PID 11944 (started by zgacnik in C:\Users\zackg\CS341-Projects\cs341-demo)
+
+2025-08-25 11:48:14,866 - [DEBUG] - from edu.carroll.cs341.Cs341ApplicationTests in Test worker 
+Running with Spring Boot v3.5.4, Spring v6.2.9
+
+2025-08-25 11:48:14,870 - [INFO] - from edu.carroll.cs341.Cs341ApplicationTests in Test worker 
+No active profile set, falling back to 1 default profile: "default"
+
+2025-08-25 11:48:19,641 - [WARN] - from org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration in Test worker 
+spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+
+2025-08-25 11:48:20,197 - [INFO] - from edu.carroll.cs341.Cs341ApplicationTests in Test worker 
+Started Cs341ApplicationTests in 5.83 seconds (process running for 7.515)
+
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\zackg\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.6\17b32fd9f57deef02842f7f05abc4ad8127fe34e\byte-buddy-agent-1.17.6.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
